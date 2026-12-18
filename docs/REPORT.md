@@ -63,7 +63,7 @@ For device exposure, disk encryption helps protect data at rest when keys remain
 | Password choice | Support unique generated passwords and reject known weak choices. | Policy and controlled test-account checks. |
 | Authentication | Review MFA and online rate limiting separately. | Authorized test plan and authentication logs. |
 
-These are proposed review actions. No control was enabled, bypassed, or validated on Mustafa's devices.
+These review actions are recommendations. The experiment did not test controls on physical devices.
 
 ### Limitations
 
@@ -71,11 +71,11 @@ Only six constructed accounts and eleven total distinct candidates were used. Re
 
 ### Reproduction and provenance
 
-The companion ZIP contains `run_lab.py`, `verify_evidence.py`, setup instructions, original run evidence, and Arabic interview notes. Run `bash scripts/setup-john.sh`, then `python3 run_lab.py --john-dir tools/john-1.9.0/run --output evidence/my-new-run`, and validate with `python3 verify_evidence.py evidence/my-new-run`.
+The companion ZIP contains `run_lab.py`, `verify_evidence.py`, setup instructions, original run evidence, and the report source. Run `bash scripts/setup-john.sh`, then `python3 run_lab.py --john-dir tools/john-1.9.0/run --output evidence/my-new-run`, and validate with `python3 verify_evidence.py evidence/my-new-run`.
 
 Each reproduction creates a new random comparison and must use a new output directory. Expected recovery counts remain 3, 5, and 6; hashes and random plaintexts will differ. The setup downloads the official John source and checks a pinned observed SHA-256. It does not claim independent GPG verification.
 
-This independent report was prepared for Mustafa Al Azzawi with Codex assistance. The new code and experiments were executed in the assistant's Linux environment under his direction. Earlier presentation files are not republished and no historical results are invented. Mustafa should reproduce the lab and understand its limitations before using it as an interview demonstration.
+Mustafa Al Azzawi directed this independent study. Codex prepared the scripts, ran the synthetic experiments on Linux and drafted the analysis and report. All reported measurements come from the 25 November 2026 runs.
 
 ### References
 
