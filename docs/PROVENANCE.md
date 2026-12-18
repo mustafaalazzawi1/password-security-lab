@@ -2,11 +2,9 @@
 
 **Report owner:** Mustafa Al Azzawi. **Prepared:** 25 November 2026.
 
-This is a new, independent educational report. The user requested a password/physical-security portfolio project, later supplied an earlier presentation as background, and requested an independent report under his name. The earlier slides are preserved separately and are not republished or modified in this package.
+Mustafa Al Azzawi directed this independent study. Codex prepared the scripts, ran the synthetic experiments on Linux and drafted the analysis and report. All reported measurements come from the 25 November 2026 runs. An earlier presentation provided background only. The measurements are independent of any earlier coursework.
 
-Codex prepared the new reproduction harness, ran the synthetic experiments in a Linux environment, and drafted the analysis and report under Mustafa's direction. This package does not claim Mustafa personally executed these new commands before reviewing it. It does not imply the newly measured results were obtained during an earlier course.
-
-The earlier presentation is not evidence of real data exfiltration, a remote shell, device compromise, or a completed password audit. The current experiment starts at a supplied readable hash copy and demonstrates candidate verification only. It does not recreate an unknown-USB payload.
+The experiment starts with a readable copy of synthetic hashes and measures candidate verification. It makes no claims about USB payloads, device compromise, remote access or data extraction.
 
 ## Tool provenance
 
@@ -19,4 +17,4 @@ The earlier presentation is not evidence of real data exfiltration, a remote she
 
 ## Public copy contents
 
-Only synthetic accounts, public demonstration passwords, new analysis, references, and code. The source presentations, private email address, desktop screenshots, and unrelated projects are excluded. No external service, account permission, or GitHub repository was changed to run this lab.
+The package contains synthetic accounts, demonstration data, source code, recorded evidence, analysis and references. The earlier slides remain outside the package.

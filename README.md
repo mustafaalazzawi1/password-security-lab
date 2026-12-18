@@ -2,9 +2,9 @@
 
 [![Verify evidence and tests](https://github.com/mustafaalazzawi1/password-security-lab/actions/workflows/verify.yml/badge.svg)](https://github.com/mustafaalazzawi1/password-security-lab/actions/workflows/verify.yml)
 
-A small, reproducible offline password-auditing lab and independent security report for **Mustafa Al Azzawi**.
+This lab compares three candidate lists across six fictional accounts and documents what the results can establish about password exposure.
 
-[Interactive case study](https://mustafa-al-azzawi-portfolio.mustafaalazzawi.chatgpt.site/security-lab.html) · [PDF report](docs/Password-Security-Report.pdf) · [Arabic interview notes](docs/INTERVIEW-NOTES-AR.md)
+[Interactive case study](https://mustafa-al-azzawi-portfolio.mustafaalazzawi.chatgpt.site/security-lab.html) · [PDF report](docs/Password-Security-Report.pdf)
 
 ## What the experiment shows
 
@@ -59,7 +59,6 @@ The **24 regression tests** include 22 evidence-verifier tests covering valid ev
 
 - `docs/REPORT.md`: accessible report source.
 - `docs/Password-Security-Report.pdf`: formatted report.
-- `docs/INTERVIEW-NOTES-AR.md`: Arabic study and interview notes.
 - `docs/PROVENANCE.md`: what was executed, what was not, and authorship context.
 - `evidence/verification.json`: independent evidence-consistency check.
 
@@ -80,8 +79,8 @@ Documentation checked 25 November 2026. The report is educational and does not c
 
 The prebuilt PDF is included. To rebuild it on Linux, install Python packages `reportlab` and `matplotlib`, with DejaVu Sans fonts available under `/usr/share/fonts/truetype/dejavu`, then run `python3 scripts/build_report.py`. This reads the recorded evidence; it does not rerun John.
 
-## Preparation
+## Project provenance
 
-Prepared for Mustafa's portfolio with Codex assistance. The new scripts, execution evidence, analysis, and report were produced on 25 November 2026. No old presentation or undocumented historical result is represented as evidence for these new runs. Mustafa should reproduce and understand the lab before presenting the new implementation as a skill demonstration in an interview.
+Mustafa Al Azzawi directed this independent study. Codex prepared the scripts, ran the synthetic experiments on Linux and drafted the analysis and report. All reported measurements come from the 25 November 2026 runs. [Experiment scope and tool provenance](docs/PROVENANCE.md).
 
 John remains an external dependency under its own license; its executable and source are not bundled. See its official source for license terms. The new report and supporting project currently carry no open-source license grant.
